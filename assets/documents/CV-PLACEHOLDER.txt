@@ -1,2 +1,0 @@
-Add the actual CV PDF to this folder. Set assets.cv in js/script.js to its
-relative path, for example assets/documents/mave-ancog-cv.pdf.

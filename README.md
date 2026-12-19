@@ -9,7 +9,7 @@ A responsive, single-page portfolio for a BSIT student at Davao Oriental State U
 - Reduced-motion support and keyboard focus styles
 - Project cards with abstract illustrations
 - Email draft form and direct contact links
-- Configurable original portrait and CV PDF
+- Original portrait and downloadable one-page CV
 
 ## Technologies
 
@@ -20,17 +20,18 @@ HTML5, CSS3, and vanilla JavaScript. No installation or build step is required.
     index.html
     css/style.css
     js/script.js
-    assets/images/ORIGINAL-PORTRAIT-PLACEHOLDER.txt
-    assets/documents/CV-PLACEHOLDER.txt
+    assets/images/ara oh.png
+    assets/documents/mave-m-ancog-cv.pdf
+    tools/generate-cv.cjs
     README.md
 
 ## Preview locally
 
 Open index.html in a modern browser. The navigation and project content work directly from the local file.
 
-## Add the portrait and CV
+## Update the portrait and CV
 
-Place the original photograph in assets/images and the actual PDF in assets/documents. In js/script.js, replace the null values in the assets object with the corresponding relative paths. The portrait is cropped to fit its frame. Until a PDF is configured, the CV button displays an availability message.
+The portrait is referenced in index.html and cropped to fit its frame. The CV download links directly to assets/documents/mave-m-ancog-cv.pdf. To regenerate the CV after editing its content, run `node tools/generate-cv.cjs` with Node.js installed.
 
 The contact form opens a prefilled draft in the visitor's email application. Sending happens in that application. No backend is configured.
 

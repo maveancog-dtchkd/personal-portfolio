@@ -1,8 +1,3 @@
-/* Replace these null values with local asset paths when available. */
-const assets = {
-  cv: null // e.g. "assets/documents/mave-ancog-cv.pdf"
-};
-
 // Academic project illustrations are abstract icons until screenshots are available.
 const projects = [
   ["Barangay Health Center Management System", "An academic application designed to manage barangay health center operations, including patient records, appointments, staff management, and billing.", ["Java", "Java Swing", "MySQL"], "health"],
@@ -99,17 +94,6 @@ if (!reducedMotion.matches) {
     });
   }
 }
-
-document.querySelector("#cv-button").addEventListener("click", () => {
-  if (!assets.cv) {
-    document.querySelector("#cv-status").textContent = "The CV will be available once the PDF is added.";
-    return;
-  }
-  const link = document.createElement("a");
-  link.href = assets.cv;
-  link.download = "";
-  link.click();
-});
 
 // The visitor sends the draft through their own email application.
 document.querySelector("#contact-form").addEventListener("submit", event => {

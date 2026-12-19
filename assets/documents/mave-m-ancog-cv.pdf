@@ -1,0 +1,93 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3956 >>
+stream
+0.094 0.141 0.239 rg 0 697 595 145 re f
+0.80 0.72 0.94 rg 42 811 32 3 re f
+BT /F2 30 Tf 1 1 1 rg 1 0 0 1 42 776 Tm (Mave M. Ancog) Tj ET
+BT /F1 13 Tf 0.80 0.72 0.94 rg 1 0 0 1 42 753 Tm (BSIT Student  |  Third Year) Tj ET
+BT /F1 10 Tf 1 1 1 rg 1 0 0 1 42 730 Tm (mabime1112@gmail.com) Tj ET
+BT /F1 10 Tf 1 1 1 rg 1 0 0 1 190 730 Tm (github.com/maveancog-dtchkd) Tj ET
+BT /F1 10 Tf 1 1 1 rg 1 0 0 1 42 711 Tm (maveancog-dtchkd.github.io/personal-portfolio/) Tj ET
+BT /F2 10 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 668 Tm (CAREER OBJECTIVE) Tj ET
+0.86 0.83 0.93 rg 42 660.3 511 0.7 re f
+BT /F1 10.5 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 646 Tm (Third-year BSIT student seeking an internship to apply programming and database skills,) Tj ET
+BT /F1 10.5 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 631 Tm (contribute to software projects, and continue learning through hands-on development.) Tj ET
+BT /F2 10 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 600 Tm (EDUCATIONAL BACKGROUND) Tj ET
+0.86 0.83 0.93 rg 42 592.3 511 0.7 re f
+BT /F2 12 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 577 Tm (Davao Oriental State University \(DOrSU\)) Tj ET
+BT /F1 10.5 Tf 0.28 0.33 0.42 rg 1 0 0 1 42 560 Tm (Bachelor of Science in Information Technology \(BSIT\)  |  Third Year) Tj ET
+BT /F2 10 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 529 Tm (TECHNICAL SKILLS) Tj ET
+0.86 0.83 0.93 rg 42 521.3 511 0.7 re f
+BT /F2 10 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 505 Tm (Programming) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 120 505 Tm (Java, PHP, JavaScript, Python, HTML, CSS) Tj ET
+BT /F2 10 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 486 Tm (Database) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 120 486 Tm (MySQL) Tj ET
+BT /F2 10 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 467 Tm (Tools) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 120 467 Tm (Visual Studio Code, Git, GitHub, XAMPP, Postman, Arduino) Tj ET
+BT /F2 10 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 448 Tm (Concepts) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 120 448 Tm (OOP, MVC, CRUD, REST API integration, database management, design patterns) Tj ET
+BT /F2 10 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 417 Tm (SELECTED ACADEMIC PROJECTS) Tj ET
+0.86 0.83 0.93 rg 42 409.3 511 0.7 re f
+BT /F2 11 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 391 Tm (Barangay Health Center Management System) Tj ET
+BT /F1 9.5 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 376 Tm (Java, Java Swing, MySQL) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 42 362 Tm (Designed to manage patient records, appointments, staff and billing.) Tj ET
+BT /F2 11 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 336 Tm (TaskFlow API) Tj ET
+BT /F1 9.5 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 321 Tm (PHP, JavaScript, MySQL) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 42 307 Tm (Task management website demonstrating API integration between front and back ends.) Tj ET
+BT /F2 11 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 281 Tm (Task Management System) Tj ET
+BT /F1 9.5 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 266 Tm (PHP, MySQL, MVC) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 42 252 Tm (Full-stack task management application using structured MVC architecture.) Tj ET
+BT /F2 11 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 226 Tm (Arduino Motion Detection System) Tj ET
+BT /F1 9.5 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 211 Tm (Arduino UNO R4 WiFi, PIR sensor, RGB LED, buzzer) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 42 197 Tm (Arduino project using motion sensing with visual and audio indicators.) Tj ET
+BT /F2 11 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 171 Tm (Weather Monitoring System) Tj ET
+BT /F1 9.5 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 156 Tm (Arduino, DHT11, OLED) Tj ET
+BT /F1 10 Tf 0.28 0.33 0.42 rg 1 0 0 1 42 142 Tm (Experimental project combining weather sensor readings with an OLED display.) Tj ET
+BT /F2 10 Tf 0.38 0.28 0.55 rg 1 0 0 1 42 92 Tm (INTERESTS) Tj ET
+0.86 0.83 0.93 rg 42 84.3 511 0.7 re f
+BT /F1 10.5 Tf 0.094 0.141 0.239 rg 1 0 0 1 42 69 Tm (Exploring technology, programming, creative IT projects, movies, animation and K-dramas.) Tj ET
+0.80 0.72 0.94 rg 42 39 511 1 re f
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 727 162 740] /Border [0 0 0] /A << /S /URI /URI (mailto:mabime1112@gmail.com) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [190 727 350 740] /Border [0 0 0] /A << /S /URI /URI (https://github.com/maveancog-dtchkd) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 708 282 721] /Border [0 0 0] /A << /S /URI /URI (https://maveancog-dtchkd.github.io/personal-portfolio/) >> >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000279 00000 n 
+0000000349 00000 n 
+0000000424 00000 n 
+0000004432 00000 n 
+0000004572 00000 n 
+0000004721 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+4888
+%%EOF
