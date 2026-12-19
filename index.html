@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mave M. Ancog, BSIT student and aspiring software developer.">
+  <title>Mave M. Ancog | Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="nav-wrap wrap">
+      <a class="brand" href="#home" aria-label="Mave Ancog home">M<span>.</span>A</a>
+      <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="line"></span> PERSONAL PORTFOLIO</p>
+          <p class="greeting">Hello, I'm</p>
+          <h1>Mave M. Ancog<span>.</span></h1>
+          <p class="role"><span id="typed">BSIT Student</span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="intro">Hi! I'm Mave, an Information Technology student who enjoys exploring technology, learning programming, and developing projects that turn ideas into functional applications.</p>
+          <div class="actions"><a class="button primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a><a class="button secondary" href="#contact">Contact Me</a></div>
+          <p class="motto">“It is what it is.”</p>
+        </div>
+        <div class="portrait-stage">
+          <div class="portrait-frame">
+            <img id="portrait" src="assets/images/ara%20oh.png" alt="Portrait of Mave M. Ancog">
+          </div>
+          <div class="portrait-caption"><span class="dot"></span> BSIT Student <span class="caption-divider">/</span> DOrSU</div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section wrap">
+      <p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2>
+      <div class="about-grid">
+        <div><p>I'm continuously improving my technical skills through academic projects, experimentation, and hands-on learning. I enjoy seeing how an idea becomes a working application, one step at a time.</p><p>Outside of programming, I enjoy movies across genres, especially animated films and Korean dramas.</p></div>
+        <div class="interest-card"><h3>My interests</h3><div class="tags"><span>Movies</span><span>Animation</span><span>K-dramas</span><span>Technology</span><span>Creative IT projects</span></div></div>
+      </div>
+    </section>
+    <section id="skills" class="band"><div class="section wrap">
+      <p class="eyebrow">TECHNICAL TOOLKIT</p><h2>Skills</h2>
+      <div class="skills-grid">
+        <article class="card"><h3>Programming &amp; Development</h3><div class="tags"><span>Java</span><span>PHP</span><span>JavaScript</span><span>Python</span><span>HTML</span><span>CSS</span></div></article>
+        <article class="card"><h3>Database</h3><div class="tags"><span>MySQL</span></div></article>
+        <article class="card"><h3>Tools &amp; Technologies</h3><div class="tags"><span>Arduino</span><span>Git</span><span>GitHub</span><span>XAMPP</span><span>Postman</span><span>Visual Studio Code</span></div></article>
+        <article class="card"><h3>Concepts</h3><div class="tags"><span>Object-Oriented Programming</span><span>MVC Architecture</span><span>REST API Integration</span><span>CRUD Operations</span><span>Design Patterns</span><span>Database Management</span></div></article>
+      </div>
+    </div></section>
+    <section id="projects" class="section wrap">
+      <p class="eyebrow">SELECTED WORK</p><h2>Academic Projects</h2>
+      <div class="projects-grid" id="project-list"></div>
+    </section>
+    <section id="education" class="band"><div class="section wrap">
+      <p class="eyebrow">LEARNING JOURNEY</p><h2>Education</h2>
+      <article class="education-card card"><div class="edu-icon" aria-hidden="true">◇</div><div><h3>Davao Oriental State University</h3><p>Bachelor of Science in Information Technology</p></div></article>
+      <div class="cv"><button class="button secondary" id="cv-button">Download My CV</button><span id="cv-status" role="status">CV PDF not yet available.</span></div>
+    </div></section>
+    <section id="contact" class="section wrap">
+      <p class="eyebrow">GET IN TOUCH</p><h2>Contact</h2>
+      <div class="contact-grid"><div class="contact-links">
+        <a class="card contact-card" href="mailto:mabime1112@gmail.com"><small>Email</small><strong>mabime1112@gmail.com</strong><span aria-hidden="true">↗</span></a>
+        <a class="card contact-card" href="https://github.com/maveancog-dtchkd" target="_blank" rel="noopener noreferrer"><small>GitHub</small><strong>maveancog-dtchkd</strong><span aria-hidden="true">↗</span></a>
+      </div>
+      <form class="card" id="contact-form"><h3>Write a message</h3><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"><label for="email">Your email</label><input id="email" name="email" type="email" required autocomplete="email"><label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea><button class="button primary" type="submit">Open email draft ↗</button><p class="form-note" role="status" id="form-status">Opens your email app to send the message.</p></form></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© Mave M. Ancog</span><a href="#home" id="top-link">Back to top ↑</a></div></footer>
+</body>
+</html>
